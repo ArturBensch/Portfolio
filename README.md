@@ -23,7 +23,7 @@ Olá!
 
 ## **💫💫Cases de Sucessos Reais💫💫**
 
-### **Projeto Automatização dos Gráficos de Faturamento do Conselho de Exportação**
+##  **- Projeto Automatização dos Gráficos de Faturamento do Conselho de Exportação**
 - Desenvolvi e automatizei dashboards para a área de uma empresa *xxxx*, promovendo maior agilidade, segurança e insights.
 - Além disso, apresentei esse projeto para as demais áreas, estimulando novas iniciativas de BI.
 
@@ -36,7 +36,7 @@ Olá!
 **[Acesse meu Projeto para maiores detalhes:](https://github.com/ArturBensch/Projeto-Tableau)**
 
 
-### **Projeto BI for Procurement 🛒**
+##  **- Projeto BI for Procurement 🛒**
  - Participei ativamente de um grande projeto de dados para a área de Compras. Esse projeto trouxe um grande saving e cultura de data driven para a empresa.
     <p align="center">
     <img alt="Descrição do Gráfico" width="70%" src="https://github.com/user-attachments/assets/83616ebb-b312-43e7-96b9-bcc27700c13b">
@@ -54,7 +54,7 @@ Olá!
     <img alt="Descrição do Gráfico" width="50%" src="https://github.com/user-attachments/assets/4d18bf9e-19c8-48bd-99f7-3d5de794352b">
     </p>
 
-### **Case: Cálculo Avançadp de SAVING com SQL**
+## **- Case: Cálculo Avançado de SAVING com SQL 💰**
 - Desenvolvi um algoritmo em SQL para o cálculo preciso de Saving em Procurement, solucionando o complexo desafio de dados conhecido como "Gaps and Islands".
 - A solução utiliza *Common Table Expressions (CTEs)* para estruturar a lógica e Funções de Janela (LAG, SUM() OVER) para garantir a base de cálculo correta para cada transação.
 
