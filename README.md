@@ -33,7 +33,7 @@ Olá!
   <img alt="Descrição do Gráfico" width="70%" src="https://github.com/user-attachments/assets/ee70b4a0-38a7-4462-98d9-ceff4b135566">
 </p>
 
-**[Acesse meu case para maiores detalhes:](https://github.com/ArturBensch/Projeto-Tableau)**
+**[Acesse meu Projeto para maiores detalhes:](https://github.com/ArturBensch/Projeto-Tableau)**
 
 
 ### **Projeto BI for Procurement 🛒**
@@ -53,6 +53,14 @@ Olá!
   <p align="center">
     <img alt="Descrição do Gráfico" width="50%" src="https://github.com/user-attachments/assets/4d18bf9e-19c8-48bd-99f7-3d5de794352b">
     </p>
+
+### **Case: Cálculo Avançadp de SAVING com SQL**
+- Desenvolvi um algoritmo em SQL para o cálculo preciso de Saving em Procurement, solucionando o complexo desafio de dados conhecido como "Gaps and Islands".
+- A solução utiliza *Common Table Expressions (CTEs)* para estruturar a lógica e Funções de Janela (LAG, SUM() OVER) para garantir a base de cálculo correta para cada transação.
+
+**[Acesse meu case para maiores detalhes:](https://github.com/ArturBensch/SQL-Case_Procurement)**
+  
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------  
 
