@@ -8,9 +8,9 @@
 # **SOBRE**
 Olá!
 
-📌 Trabalho na área de análise de dados e BI há quase 2 anos.
+📌 Trabalho na área de análise de dados e BI há mais de 3 anos.
 
-📌 Com experiência no uso de Tableau, SQL, Excel e AWS, atuei em diversos setores corporativos, como comercial, compras, financeiro e logística. Participei de grandes projetos, impulsionando não apenas a cultura de BI, mas também gerando savings e contribuindo para o aumento dos lucros da empresa.
+📌 Com experiência no uso de Tableau, SQL, Excel e AWS, atuei em diversos setores corporativos, como comercial, compras, financeiro, logística e outros. Participei de grandes projetos, impulsionando não apenas a cultura de BI, mas também gerando savings, contribuindo para o aumento de lucro da empresa ou da produtividade das atividades corporativas.
 ↳ Essa experiência fortaleceu minha habilidade de comunicar e simplificar dados, promovendo insights para públicos diversos, ao mesmo tempo em que aprimorei minha capacidade de trabalhar de forma colaborativa em grandes equipes multidisciplinares...
 
 📌 Meu objetivo vai além de apresentar números e gráficos; busco compreender as necessidades do negócio para oferecer soluções estratégicas que resolvam desafios específicos.
