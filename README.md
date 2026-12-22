@@ -94,10 +94,9 @@ Projeto de Business Intelligence e Engenharia de Dados para a área de **Crédit
 - **Construção de Comunidade:** engajamento e liderança de iniciativas voltadas a estudantes para fomentar a cultura de nuvem e IA no campus.
 - **Disseminação de Conhecimento:** ampliação da conscientização sobre tecnologias AWS, inspirando colegas a aprender, inovar e desenvolver projetos práticos.
 - **Certificação Oficial:** conclusão do programa com certificado de reconhecimento como **Student Builder Campus Leader** na UTFPR.
-
 <p align="center">
   <img alt="Kit oficial AWS Student Builder Campus Leader" width="48%" src="https://media.licdn.com/dms/image/v2/D4D22AQFXkysBvjD5Bg/feedshare-shrink_1280/B4DaBuBAeiK4AQ-/0/1788552153517?e=1799280000&v=beta&t=FWBH6wclKaWxXWHE-U-JEwdvryUT8ZDm3iDo3-ljvsg">
-  <img alt="Certificado AWS Student Builder Campus Leader - Artur Bensch Borst" width="48%" src="<img width="1056" height="818" alt="image" src="<img width="1056" height="818" alt="Certificado AWS" src="https://github.com/user-attachments/assets/630c595c-fd7b-4221-9927-9e4d98ca1aab">
+  <img alt="Certificado AWS Student Builder Campus Leader" width="48%" src="Certificado AWS.png">
 </p>
 
 
