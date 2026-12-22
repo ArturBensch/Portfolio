@@ -106,11 +106,10 @@ Projeto de Business Intelligence e Engenharia de Dados para a área de **Crédit
 - Análise exploratória utilizando Python e bibliotecas de dados (**Pandas, Matplotlib**, etc.) com foco em vendas de produtos de uma rede varejista.
 - Construção de visualizações com os principais insights de negócio, como a análise de tendência de vendas ao longo dos dias da semana.
 
-<p align="center">
-  <img alt="Gráfico de análise de vendas" width="70%" src="https://github.com/user-attachments/assets/2eaac75d-3b05-4130-8ab7-ddb22fe35586">
-</p>
+https://github.com/user-attachments/assets/d07d54c2-dfa2-41b9-9693-1f5a1cd883ba
 
-**[Acesse o projeto para maiores detalhes](https://github.com/ArturBensch/Supermarket-sales)**
+**[Acesse o case para maiores detalhes](https://github.com/ArturBensch/CasePowerBI.git)**
+
 
 ---
 
